@@ -1,0 +1,14 @@
+torch
+transformers
+librosa
+pandas
+scikit-learn
+soundfile
+openai-whisper
+language-tool-python
+textstat
+jupyter
+notebook
+matplotlib
+seaborn
+tqdm
