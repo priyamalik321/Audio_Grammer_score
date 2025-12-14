@@ -1,2 +1,4 @@
 .venv
 dataset
+patch_nb.py
+check_gpu.py
